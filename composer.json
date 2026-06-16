@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-product-attachments",
+  "description": "Attach manuals, specs, warranties, and guides to products Display files on product pages, categories, and widgets Add external links instead of uploading files Show attachments in customer order details Include product attachments in transactional emails",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/magento-2-product-attachment",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/magento-2-product-attachment",
+    "source": "https://github.com/Toweringmedia-extensions/module-product-attachments"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
